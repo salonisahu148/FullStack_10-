@@ -15,7 +15,7 @@
 <body>
     
 
- <header>
+ <!-- <header>
       <nav class="navbar bg-primary px-5 ">
         <div ><i class="bi bi-lock"></i></div>
         <div class="navbar-brand text-light fw-bold fs-3">password manager</div>
@@ -41,7 +41,7 @@
               </ol>
       </section>
     </main> -->
-<section class="container p-3 rounded shadow border">
+  <!--<section class="container p-3 rounded shadow border">
 <div>
     <label for="websitename">Website Name</label>
      <input
@@ -54,8 +54,53 @@
 </div>
 </section>
 
+ -->
 
+  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Manager</title>
 
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Password Manager</h1>
+        <p>Store your passwords in one place</p>
+
+        <div class="form">
+
+            <input type="text" id="website"
+                placeholder="Enter Website Name">
+
+            <input type="text" id="username"
+                placeholder="Enter Username or Email">
+
+            <input type="password" id="password"
+                placeholder="Enter Password">
+
+            <button onclick="savePassword()">
+                Save Password
+            </button>
+
+        </div>
+
+        <h2>Saved Passwords</h2>
+
+        <div id="passwordList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
 
 
 
