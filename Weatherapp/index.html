@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar px-5 bg-primary">
+        <div class="navbar-brand text-light fs-3">Mausum ka haal</div>
+      </nav>
+    </header>
+    <main>
+      <div class="container mt-3 rounded shadow border p-3 text-center">
+        <input
+          type="text"
+          name="city"
+          id="city"
+          class="form-control mb-2"
+          placeholder="enter your city name"
+        />
+        <button class="btn btn-primary" onclick="Getweather()">
+          Get Weather
+        </button>
+        <p>Temp: <span id="temp"></span></p>
+        <img src="" alt="weathericon" id="weathericon" />
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
