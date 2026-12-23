@@ -1,10 +1,13 @@
 import Login from "./Components/Login";
+import Register from "./Components/Register";
 function App() {
   return (
     <>
-      
-       <Login/>
-     
+      <div id="main">
+        
+        <Login />
+        <Register />
+      </div>
     </>
   );
 }
