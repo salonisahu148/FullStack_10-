@@ -55,26 +55,15 @@ const Products = () => {
           {products.map((item, idx) => (
             <div
               key={idx}
-              className="bg-white w-100 rounded-xl shadow-lg overflow-hidden 
+              className="relative bg-white w-100 rounded-xl shadow-lg overflow-hidden 
                 hover:shadow-2xl transition duration-300"
             >
-              <div className="relative">
-                <img src={item.image} className="w-full h-52 object-contain"  />
-                  <div className="flex gap-3 absolute top-0 right-0">
-                  <div
-                    className="border p-1.5 rounded-full hover:bg-green-300"
-                    onClick={() => {
-                      setIsProductEditModalOpen(true);
-                      setSelectedProduct(item);
-                    }}
-                  >
-                    <FiEdit />
-                  </div>
-                  <div className="border p-1.5 rounded-full hover:bg-red-300">
-                    <IoTrash />
-                  </div>
+              <div className="p-3 h-full" onClick={() => navigate(`/productDetails/${item.id}`)}>
+                <div>
+                  <img src={item.image} className="w-full h-52 object-contain"  />
                 </div>
-              </div>
+
+              
              
 
               
@@ -94,11 +83,29 @@ const Products = () => {
                 <span className="text-xl italic font-bold text-gray-900">
                   Rs.{item.price*100}
                 </span>
+                <div>
+                    <div className="flex gap-3 absolute top-0 right-0">
+                  <div
+                    className="border p-1.5 rounded-full hover:bg-green-300"
+                    onClick={() => {
+                      setIsProductEditModalOpen(true);
+                      setSelectedProduct(item);
+                    }}
+                  >
+                    <FiEdit />
+                  </div>
+                  <div className="border p-1.5 rounded-full hover:bg-red-300">
+                    <IoTrash />
+                  </div>
+                </div>
+                </div>
                 <button className="w-full bottom-0 bg-black text-white py-2 rounded-lg mt-4 hover:bg-gray-800 ">
                   Add to Cart
                 </button>
               </div>
             </div>
+             </div>
+
           ))}
         </div>
       ) : (

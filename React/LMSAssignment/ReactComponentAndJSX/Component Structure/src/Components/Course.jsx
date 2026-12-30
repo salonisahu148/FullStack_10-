@@ -1,4 +1,4 @@
-
+import '../Components/Course.css';
 const Course = () => {
   return (
     <>
